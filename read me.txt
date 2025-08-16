@@ -1,0 +1,43 @@
+PROJECT: Named Entity Recognition (NER) from News Articles  
+Task: Task 3 - Elevvo Pathways  
+Author: Rimsha Bibi  
+
+
+DESCRIPTION:
+This project implements a custom Named Entity Recognition (NER) system using a spaCy-trained model and provides an interactive user interface using Streamlit. The goal is to extract entities from user-input news article text, categorize them, and display them in a clean, readable format.
+
+FEATURES:
+- Load a custom-trained spaCy NER model (`./output/model-best`)
+- User inputs a news article or sentence
+- Real-time NER tagging of entities
+- Color-coded entities for better readability
+- Option to export extracted entities to a CSV file
+- Web deployment-ready using Streamlit
+
+FILES INCLUDED:
+- `app.py`: Streamlit-based frontend for interacting with the NER model
+- `output/model-best/`: Trained spaCy model directory
+- `README.txt`: Project overview and usage guide
+
+HOW TO RUN:
+1. Make sure you have Anaconda or Python environment set up.
+2. Install dependencies:
+   pip install -r requirements.txt
+3. Run the app:
+   streamlit run app.py
+
+USAGE:
+- Paste a news article or sentence in the input box.
+- Click 'Analyze' to extract and display named entities.
+- View results in a structured and highlighted format.
+- Optionally, download the results as a CSV file.
+
+REQUIREMENTS:
+- Python 3.7+
+- spaCy
+- Streamlit
+- pandas (for CSV export)
+
+CREDITS:
+This project was developed as part of the Elevvo Pathways program to enhance practical skills in NLP and full-stack ML app deployment.
+
